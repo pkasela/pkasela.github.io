@@ -8,53 +8,47 @@ layout: homepage
 
 ## Publications
 
-- **Mnemonics Training: Multi-Class Incremental Learning without Forgetting**
+- **A Multi-Domain Benchmark for Personalized Search Evaluation**
   <br>
-  **Yaoyao Liu**, Yuting Su, An-An Liu, Bernt Schiele, Qianru Sun
+  Elias Bassani, **Pranav Kasela**, Alessandro Raganato, Gabriella Pasi
   <br>
-  IEEE Conference on Computer Vision and Pattern Recognition. **CVPR 2020**.
+  **CIKM '22**: Proceedings of the 31st ACM International Conference on Information & Knowledge Management.
   <br>
-  [[PDF](https://arxiv.org/pdf/2002.10211.pdf)] [[Code](https://github.com/yaoyao-liu/mnemonics)] [[Project](https://mnemonics.yyliu.net/)] <strong><i style="color:#e74d3c">Oral Presentation</i></strong>
+  [[PDF](https://dl.acm.org/doi/pdf/10.1145/3511808.3557536)] [[Code](https://github.com/AmenRa/a-multi-domain-benchmark-for-personalized-search-evaluation)] [[Baselines Code](https://github.com/AmenRa/amdbfpse-baselines)]
 
-- **Learning to Self-Train for Semi-Supervised Few-Shot Classification**
+- **SE-PEF: a Resource for Personalized Expert Finding**
   <br>
-  Xinzhe Li, Qianru Sun, **Yaoyao Liu**, Shibao Zheng, Qin Zhou, Tat-Seng Chua, Bernt Schiele
+  **Pranav Kasela**, Gabriella Pasi, Raffaele Perego
   <br>
-  33rd Conference on Neural Information Processing Systems. **NeurIPS 2019**.
+  **SIGIR-AP '23**: Proceedings of the Annual International ACM SIGIR Conference on Research and Development in Information Retrieval in the Asia Pacific Region.
   <br>
-  [[PDF](http://papers.nips.cc/paper/9216-learning-to-self-train-for-semi-supervised-few-shot-classification.pdf)] [[Code](https://github.com/xinzheli1217/learning-to-self-train)] [[Poster](https://people.mpi-inf.mpg.de/~yaliu/files/learning-to-self-train-poster.pdf)]
+  [[PDF](https://dl.acm.org/doi/pdf/10.1145/3624918.3625335)] [[Code](https://github.com/pkasela/SE-PEF)]
+  
+- **DESIRE-ME: Domain-Enhanced Supervised Information Retrieval Using Mixture-of-Experts**
+  <br>
+  **Pranav Kasela**, Gabriella Pasi, Raffaele Perego, Nicola Tonellotto 
+  <br>
+  **ECIR '24:** European Conference on Information Retrieval
+  <br>
+  [[PDF](https://arxiv.org/pdf/2403.13468)] [[Code](https://github.com/pkasela/DESIRE-ME)]
 
-- **Meta-Transfer Learning for Few-Shot Learning**
-  <br>
-  Qianru Sun\*, **Yaoyao Liu\***, Tat-Seng Chua, Bernt Schiele
-  <br>
-  IEEE Conference on Computer Vision and Pattern Recognition. **CVPR 2019**.
-  <br>
-  [[PDF](http://openaccess.thecvf.com/content_CVPR_2019/papers/Sun_Meta-Transfer_Learning_for_Few-Shot_Learning_CVPR_2019_paper.pdf)] [[Code](https://github.com/yaoyao-liu/meta-transfer-learning)] [[Project](https://mtl.yyliu.net/)] [[Poster](https://people.mpi-inf.mpg.de/~yaliu/files/meta-transfer-learning-poster.pdf)]
 
+- **SE-PQA: Personalized Community Question Answering**
+  <br>
+  **Pranav Kasela**, Marco Braga, Gabriella Pasi, Raffaele Perego
+  <br>
+  **WWW '24**: Companion Proceedings of the ACM on Web Conference 2024
+  <br>
+  [[PDF](https://arxiv.org/pdf/2306.16261)] [[Code](https://github.com/pkasela/SE-PQA)]
 
-## Selected Talks
-
-- **Learning to Self-Train for Semi-Supervised Few-Shot Classification**
+- **Denoising Attention for Query-aware User Modeling in Personalized Search**
   <br>
-  NeurIPS Official Meetups
+  Elias Bassani, **Pranav Kasela**, Gabriella Pasi
   <br>
-  Beijing, China, December 2019 [[Slides](https://people.mpi-inf.mpg.de/~yaliu/files/learning-to-self-train-slides.pdf)]
-
-- **Multi-Class Incremental Learning**
+  **NAACL '24**: Annual Conference of the North American Chapter of the Association for Computational Linguistics.
   <br>
-  School of Computer Science and Engineering, Nanyang Technological University
-  <br>
-  Singapore, July 2019 [[Slides](https://people.mpi-inf.mpg.de/~yaliu/files/multi-class-incremental-learning.pdf)]
-
-- **Meta-Transfer Learning for Few-Shot Learning**
-  <br>
-  School of Computing, National University of Singapore
-  <br>
-  Singapore, April 2019 [[Slides](https://people.mpi-inf.mpg.de/~yaliu/files/meta-transfer-learning-slides.pdf)]
-
+  [[PDF](https://arxiv.org/pdf/2308.15968)]
+  
 ## Services
 
-- Co-organizer: [ACM MM Asia 2020](https://mmasia2020.org/).
-- Conference Reviewers: [NeurIPS 2020](https://neurips.cc/Conferences/2020), and [CVPR 2020](http://cvpr2020.thecvf.com/).
-- Journal Reviewers: [T-PAMI](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=34), and [IJCV](https://www.springer.com/journal/11263).
+- Conference Reviewers: ICTIR 2023, CIKM 2023, ECIR 2024, CIKM 2024
