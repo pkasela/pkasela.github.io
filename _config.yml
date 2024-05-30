@@ -1,14 +1,13 @@
-title: Your Name
+title: Pranav Kasela
 position: Ph.D. Student
-affiliation: Your Affiliation
-email: yourname (at) example.edu
+affiliation: University of Milan-Bicocca & ISTI-CNR, Pisa
+email: pranav.kasela (at) unimib.it
 keywords: minimal academic
-google_scholar: https://scholar.google.com/
-github_link: https://github.com/yaoyao-liu/strata-academic
-linkedin: https://www.linkedin.com/
+google_scholar: https://scholar.google.com/citations?user=EcxlAAcAAAAJ&hl=en
+github_link: https://github.com/pkasela
+linkedin: https://www.linkedin.com/in/pranav-kasela-417508181/
 cv_link: 
 avatar: ./assets/img/avatar.png
-google_analytics: UA-111540567-4
 favicon: ./assets/img/favicon.png
 favicon_dark: ./assets/img/favicon-dark.png
 description: The Strata Academic is a simple and elegant jekyll theme for academic personal homepage.
