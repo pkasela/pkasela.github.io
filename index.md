@@ -41,6 +41,12 @@ layout: homepage
   <br>
   [[PDF](https://arxiv.org/pdf/2306.16261)] [[Code](https://github.com/pkasela/SE-PQA)]
 
+- **Utilizing ChatGPT to Enhance Clinical Trial Enrollment**
+  <br>
+  Georgios Peikos, Symeon Symeonidis, **Pranav Kasela**, Gabriella Pasi
+  <br>
+  **Arxiv**
+  [[PDF](https://arxiv.org/pdf/2306.02077)]
 - **Denoising Attention for Query-aware User Modeling in Personalized Search**
   <br>
   Elias Bassani, **Pranav Kasela**, Gabriella Pasi
