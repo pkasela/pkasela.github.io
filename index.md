@@ -46,6 +46,7 @@ layout: homepage
   Georgios Peikos, Symeon Symeonidis, **Pranav Kasela**, Gabriella Pasi
   <br>
   **Arxiv**
+  <br>
   [[PDF](https://arxiv.org/pdf/2306.02077)]
   
 - **Denoising Attention for Query-aware User Modeling in Personalized Search**
@@ -62,7 +63,7 @@ layout: homepage
   <br>
   **WI-IAT '24**: 2024 IEEE International Conference on Web Intelligence and Intelligent Agent Technology.
   <br>
-  [[PDF](https://arxiv.org/pdf/2410.22182)]
+  [[PDF](https://arxiv.org/pdf/2410.22182)] [[Code](https://github.com/pkasela/SY_SE-PQA)]
 
 - **Leveraging Large Language Models for Medical Information Extraction and Query Generation**
   <br>
@@ -70,7 +71,7 @@ layout: homepage
   <br>
   **WI-IAT '24**: 2024 IEEE International Conference on Web Intelligence and Intelligent Agent Technology.
   <br>
-  [[PDF](https://arxiv.org/pdf/2410.23851)]
+  [[PDF](https://arxiv.org/pdf/2410.23851)] [[Code](https://github.com/pkasela/LLMs-for-Medical-IE-and-QG)]
 
   
 ## Services
