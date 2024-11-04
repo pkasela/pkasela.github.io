@@ -55,6 +55,23 @@ layout: homepage
   **NAACL '24**: Annual Conference of the North American Chapter of the Association for Computational Linguistics.
   <br>
   [[PDF](https://arxiv.org/pdf/2308.15968)]
+
+- **Synthetic Data Generation with Large Language Models for Personalized Community Question Answering**
+  <br>
+  Marco Braga, **Pranav Kasela**, Alessandro Raganato, Gabriella Pasi
+  <br>
+  **WI-IAT '24**: 2024 IEEE International Conference on Web Intelligence and Intelligent Agent Technology.
+  <br>
+  [[PDF](https://arxiv.org/pdf/2410.22182)]
+
+- **Leveraging Large Language Models for Medical Information Extraction and Query Generation**
+  <br>
+  Georgios Peikos, **Pranav Kasela**, Gabriella Pasi
+  <br>
+  **WI-IAT '24**: 2024 IEEE International Conference on Web Intelligence and Intelligent Agent Technology.
+  <br>
+  [[PDF](https://arxiv.org/pdf/2410.23851)]
+
   
 ## Services
 
