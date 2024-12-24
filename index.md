@@ -94,5 +94,47 @@ layout: homepage
   
 ## Services
 
-- Conference Reviews: ICTIR 2022, ICTIR 2023, CIKM 2023, ECIR 2024, CIKM 2024, RecSys 2024
+- Conference Reviews: ICTIR 2022, ICTIR 2023, CIKM 2023, ECIR 2024, CIKM 2024, RecSys 2024, ECIR 2025
 - Journal Reviews: Computers in Biology and Medicine
+
+## Teaching
+
+- **Information Retrieval 2022/2023**
+  <br>
+  *Teaching Assistant*
+  <br>
+  Master Degree in Computer Science
+  <br>
+  University of Milano-Bicocca
+
+- **Text Mining \& Search 2022/2023**
+  <br>
+  *Tutor*
+  <br>
+  Master Degree in Data Science
+  <br>
+  University of Milano-Bicocca
+
+- **Information Retrieval 2023/2024**
+  <br>
+  *Teaching Assistant*
+  <br>
+  Master Degree in Computer Science
+  <br>
+  University of Milano-Bicocca
+
+- **Text Mining \& Search 2023/2024**
+  <br>
+  *Teaching Assistant*
+  <br>
+  Master Degree in Computer Science
+  <br>
+  University of Milano-Bicocca
+
+- **Information Retrieval and Recommender Systems 2024/2025**
+  <br>
+  *Teaching Assistant*
+  <br>
+  Bachelor’s Degree in Artificial Intelligence
+  <br>
+  University of Pavia and University of Milano-Bicocca
