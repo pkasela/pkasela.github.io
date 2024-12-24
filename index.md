@@ -107,7 +107,7 @@ layout: homepage
   <br>
   University of Milano-Bicocca
 
-- **Text Mining \& Search 2022/2023**
+- **Text Mining & Search 2022/2023**
   <br>
   *Tutor*
   <br>
@@ -123,7 +123,7 @@ layout: homepage
   <br>
   University of Milano-Bicocca
 
-- **Text Mining \& Search 2023/2024**
+- **Text Mining & Search 2023/2024**
   <br>
   *Teaching Assistant*
   <br>
