@@ -73,6 +73,24 @@ layout: homepage
   <br>
   [[PDF](https://arxiv.org/pdf/2410.23851)] [[Code](https://github.com/pkasela/LLMs-for-Medical-IE-and-QG)]
 
+
+- **Investigating Mixture of Experts in Dense Retrieval**
+  <br>
+  Effrosyni Sokli, **Pranav Kasela**, Georgios Peikos, Gabriella Pasi
+  <br>
+  **Arxiv**
+  <br>
+  [[PDF](https://arxiv.org/pdf/2412.11864)]
+
+- **PARK: Personalized Academic Retrieval with Knowledge-Graphs**
+  <br>
+  **Pranav Kasela**, Gabriella Pasi, Raffaele Perego
+  <br>
+  **SSRN Electronic Journal** *(Preprint)*
+  <br>
+  [[PDF](http://dx.doi.org/10.2139/ssrn.5063577)]
+
+
   
 ## Services
 
