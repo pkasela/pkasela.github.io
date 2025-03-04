@@ -94,8 +94,16 @@ layout: homepage
   
 ## Services
 
-- Conference Reviews: ICTIR 2022, ICTIR 2023, CIKM 2023, ECIR 2024, CIKM 2024, RecSys 2024, ECIR 2025
-- Journal Reviews: Computers in Biology and Medicine
+- Conference Reviews:
+  - ICTIR 2022, ICTIR 2023
+  - CIKM 2023, CIKM 2024
+  - ECIR 2024, ECIR 2025
+  - RecSys 2024
+  - SIGIR 2025
+  - ECAI 2025
+  - ACL 2025
+- Journal Reviews:
+  - Computers in Biology and Medicine
 
 ## Teaching
 
