@@ -5,6 +5,7 @@ body {
   color: #1e293b;
   display: flex;
   flex-direction: column;
+  overflow-y: scroll; /* Added this line */
 }
 
 .sidebar {
