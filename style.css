@@ -1,3 +1,7 @@
+html {
+  overflow-y: scroll; /* Always show scrollbar space to prevent jump */
+}
+
 body {
   margin: 0;
   font-family: Arial, sans-serif;
@@ -62,7 +66,8 @@ main {
   margin-left: 270px;
   padding: 40px;
   width: calc(100% - 270px);
-  transition: none;
+  box-sizing: border-box;
+  transition: none; /* Avoid layout jumps */
 }
 
 section {
@@ -149,6 +154,7 @@ footer {
     display: flex;
     flex-direction: column;
     align-items: center;
+    box-sizing: border-box;
   }
 
   .sidebar .nav {
@@ -171,5 +177,10 @@ footer {
   main {
     margin-left: 0;
     width: 100%;
+    box-sizing: border-box;
+  }
+
+  body {
+    overflow-x: hidden;
   }
 }
