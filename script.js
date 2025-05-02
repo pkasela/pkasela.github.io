@@ -1,13 +1,19 @@
-document.addEventListener('DOMContentLoaded', function() {
-  const links = document.querySelectorAll('.nav-link');
+// Scroll spy for active section highlighting
+document.addEventListener('DOMContentLoaded', () => {
+  const sections = document.querySelectorAll("section");
+  const navLinks = document.querySelectorAll(".nav-link");
 
-  links.forEach(link => {
-    link.addEventListener('click', function() {
-      // Remove active class from all links
-      links.forEach(link => link.classList.remove('active'));
+  function activateNav() {
+    let index = sections.length;
 
-      // Add active class to the clicked link
-      this.classList.add('active');
-    });
-  });
+    while (--index && window.scrollY + 80 < sections[index].offsetTop) {}
+
+    navLinks.forEach((link) => link.classList.remove("active"));
+    if (navLinks[index]) {
+      navLinks[index].classList.add("active");
+    }
+  }
+
+  activateNav();
+  window.addEventListener("scroll", activateNav);
 });
