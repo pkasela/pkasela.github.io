@@ -5,7 +5,6 @@ body {
   color: #1e293b;
   display: flex;
   flex-direction: column;
-  overflow-y: scroll; /* Added this line */
 }
 
 .sidebar {
@@ -63,7 +62,7 @@ main {
   margin-left: 270px;
   padding: 40px;
   width: calc(100% - 270px);
-  transition: none; /* Avoid content jump */
+  transition: none;
 }
 
 section {
@@ -142,61 +141,23 @@ footer {
   padding: 20px;
 }
 
-/* Media Query for Mobile */
 @media (max-width: 768px) {
-  /* Convert sidebar to top bar */
+  html, body {
+    overflow-x: hidden;
+  }
+
   .sidebar {
-    width: 100%;
-    height: auto;
-    position: fixed;
-    top: 0;
-    left: 0;
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center;
-    padding: 10px 20px;
-    z-index: 1000; /* Ensure it's on top */
-  }
-
-  /* Sidebar content in mobile view */
-  .sidebar img {
-    width: 50px;
-    margin: 0;
-  }
-
-  .sidebar .nav {
-    display: flex;
-    justify-content: space-around;
-    width: 100%;
-    margin-top: 0;
+    width: 100vw;
+    box-sizing: border-box;
   }
 
   .sidebar .nav a {
-    padding: 10px 15px;
-    border-left: none;
-    border-bottom: 3px solid transparent;
+    flex: 1 1 auto;
+    text-align: center;
   }
 
-  .sidebar .nav a.active {
-    background-color: transparent;
-    border-bottom: 3px solid #0284c7;
-  }
-
-  .sidebar .icons {
-    display: flex;
-    margin-top: 0;
-    gap: 15px;
-  }
-
-  /* Main content */
   main {
     margin-left: 0;
     width: 100%;
-  }
-  
-  /* Ensures no horizontal scrolling */
-  body {
-    overflow-x: hidden;
   }
 }
