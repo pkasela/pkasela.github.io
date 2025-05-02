@@ -63,7 +63,7 @@ main {
   margin-left: 270px;
   padding: 40px;
   width: calc(100% - 270px);
-  transition: margin-left 0.3s ease;
+  transition: none; /* Avoid content jump */
 }
 
 section {
