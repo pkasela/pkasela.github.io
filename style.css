@@ -142,18 +142,30 @@ footer {
 }
 
 @media (max-width: 768px) {
-  html, body {
-    overflow-x: hidden;
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
   }
 
-  .sidebar {
-    width: 100vw;
-    box-sizing: border-box;
+  .sidebar .nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
   }
 
   .sidebar .nav a {
-    flex: 1 1 auto;
-    text-align: center;
+    padding: 10px 15px;
+    border-left: none;
+    border-bottom: 3px solid transparent;
+  }
+
+  .sidebar .nav a.active {
+    background-color: transparent;
+    border-bottom: 3px solid #0284c7;
   }
 
   main {
