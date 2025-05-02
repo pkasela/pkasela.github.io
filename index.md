@@ -90,6 +90,14 @@ layout: homepage
   <br>
   [[PDF](http://dx.doi.org/10.2139/ssrn.5063577)]
 
+- **Investigating Task Arithmetic for Zero-Shot Information Retrieval**
+  <br>
+  Marco Braga, **Pranav Kasela**, Alessandro Raganato, Gabriella Pasi
+  <br>
+  **SIGIR '25**: The 48th International ACM SIGIR Conference on Research and Development in Information Retrieval
+  <br>
+  [[PDF](https://arxiv.org/pdf/2505.00649)]
+
 
   
 ## Services
