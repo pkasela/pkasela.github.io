@@ -142,23 +142,61 @@ footer {
   padding: 20px;
 }
 
+/* Media Query for Mobile */
 @media (max-width: 768px) {
-  html, body {
-    overflow-x: hidden;
+  /* Convert sidebar to top bar */
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    z-index: 1000; /* Ensure it's on top */
   }
 
-  .sidebar {
-    width: 100vw;
-    box-sizing: border-box;
+  /* Sidebar content in mobile view */
+  .sidebar img {
+    width: 50px;
+    margin: 0;
+  }
+
+  .sidebar .nav {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    margin-top: 0;
   }
 
   .sidebar .nav a {
-    flex: 1 1 auto;
-    text-align: center;
+    padding: 10px 15px;
+    border-left: none;
+    border-bottom: 3px solid transparent;
   }
 
+  .sidebar .nav a.active {
+    background-color: transparent;
+    border-bottom: 3px solid #0284c7;
+  }
+
+  .sidebar .icons {
+    display: flex;
+    margin-top: 0;
+    gap: 15px;
+  }
+
+  /* Main content */
   main {
     margin-left: 0;
     width: 100%;
+  }
+  
+  /* Ensures no horizontal scrolling */
+  body {
+    overflow-x: hidden;
   }
 }
