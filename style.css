@@ -1,4 +1,13 @@
-/* Sidebar Styles */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f8fafc;
+  color: #1e293b;
+  display: flex;
+  flex-direction: column;
+  overflow-y: scroll; /* Added this line */
+}
+
 .sidebar {
   width: 250px;
   background-color: #1e293b;
@@ -15,6 +24,10 @@
   border-radius: 50%;
   display: block;
   margin: 0 auto 10px;
+}
+
+.sidebar h1, .sidebar p {
+  text-align: center;
 }
 
 .sidebar .nav {
@@ -46,16 +59,92 @@
   text-decoration: none;
 }
 
-/* Main content styles */
 main {
-  margin-left: 270px; /* Default space for sidebar on larger screens */
+  margin-left: 270px;
   padding: 40px;
   width: calc(100% - 270px);
   transition: margin-left 0.3s ease;
 }
 
+section {
+  margin-bottom: 60px;
+}
+
+h2 {
+  border-bottom: 2px solid #0284c7;
+  padding-bottom: 5px;
+  margin-bottom: 20px;
+}
+
+.publication {
+  margin-bottom: 30px;
+  line-height: 1.5;
+}
+
+.publication-title {
+  font-weight: bold;
+  font-size: 1.1em;
+}
+
+.publication-authors {
+  font-size: 0.95em;
+  color: #555;
+}
+
+.publication-venue {
+  font-size: 0.9em;
+  color: #777;
+}
+
+.publication-links a {
+  margin-right: 10px;
+  font-size: 0.9em;
+  color: #007bff;
+  text-decoration: none;
+}
+
+.publication-links a:hover {
+  text-decoration: underline;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+
+.job {
+  margin-bottom: 1.5em;
+}
+
+.job-title {
+  font-weight: bold;
+  font-size: 1.1em;
+  margin-bottom: 4px;
+}
+
+.job-role {
+  font-style: italic;
+  color: #444;
+}
+
+.job-degree {
+  color: #666;
+  margin-bottom: 2px;
+}
+
+.job-affiliation {
+  color: #888;
+  margin-bottom: 16px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+}
+
+/* Media Query for Mobile */
 @media (max-width: 768px) {
-  /* For mobile, make sidebar a top bar */
+  /* Convert sidebar to top bar */
   .sidebar {
     width: 100%;
     height: auto;
@@ -67,7 +156,7 @@ main {
     justify-content: space-between;
     align-items: center;
     padding: 10px 20px;
-    z-index: 1000;
+    z-index: 1000; /* Ensure it's on top */
   }
 
   /* Sidebar content in mobile view */
@@ -100,14 +189,13 @@ main {
     gap: 15px;
   }
 
-  /* Mobile content adjustment */
+  /* Main content */
   main {
     margin-left: 0;
     width: 100%;
-    padding: 10px;
   }
-
-  /* Disable horizontal scrolling */
+  
+  /* Ensures no horizontal scrolling */
   body {
     overflow-x: hidden;
   }
