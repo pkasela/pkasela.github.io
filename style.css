@@ -1,5 +1,6 @@
 html {
   overflow-y: scroll; /* Always show scrollbar space to prevent jump */
+  scroll-behavior: smooth; /* Smooth scrolling for anchor links */
 }
 
 body {
@@ -9,6 +10,8 @@ body {
   color: #1e293b;
   display: flex;
   flex-direction: column;
+  font-size: 16px;
+  line-height: 1.2;
 }
 
 .sidebar {
@@ -115,6 +118,28 @@ ul {
   padding-left: 20px;
 }
 
+.cert-details {
+  flex: 1 1 auto;
+}
+
+.verify-link {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 2px 6px;
+  background-color: #e0f2fe;
+  color: #0284c7;
+  font-weight: 500;
+  font-size: 0.85em;
+  border-radius: 4px;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+#certifications .verify-link:hover {
+  background-color: #bae6fd;
+  color: #0369a1;
+  text-decoration: underline;
+}
 
 .job {
   margin-bottom: 1.5em;
