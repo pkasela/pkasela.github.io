@@ -4,260 +4,409 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Pranav Kasela</title>
-  <meta name="description" content="Portfolio of Pranav Kasela, researcher in NLP, IR, and LLMs with publications in SIGIR, NAACL, WWW, ECIR." />
-  <meta name="keywords" content="Pranav Kasela, NLP, Natural Language Processing, IR, Information Retrieval, Machine Learning, Deep Learning, LLM, Large Language Model, Personalized Systems, Research, Publications" />
-  <meta name="author" content="Pranav Kasela" />
-  <meta property="og:title" content="Pranav Kasela – Applied Scientist" />
-  <meta property="og:description" content="Explore the research, publications, teaching, work experiences, and achievements of Pranav Kasela." />
-  <meta property="og:image" content="assets/img/avatar.png" />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://pkasela.github.io" />
-  <link rel="icon" href="assets/img/favicon.png" />
+  <meta name="description" content="Portfolio of Pranav Kasela, researcher in NLP, IR, and LLMs with publications in SIGIR, NAACL, WWW, ECIR.">
+  <meta name="keywords" content="Pranav Kasela, NLP, Natural Language Processing, IR, Information Retrieval, Machine Learning, Deep Learning, LLM, Large Language Model, Personalized Systems, Research, Publications">
+  <meta name="author" content="Pranav Kasela">
+  <meta property="og:title" content="Pranav Kasela - Applied Scientist">
+  <meta property="og:description" content="Explore the research, publications, teaching, work experiences, and achievements of Pranav Kasela.">
+  <meta property="og:image" content="assets/img/avatar.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://pkasela.github.io">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
   <link rel="stylesheet" href="style.css">
   <script defer src="script.js"></script>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
 </head>
 <body>
-  <div class="sidebar">
-    <img src="assets/img/avatar.png" alt="Pranav Kasela" loading="lazy" class="avatar">
-    <h1>Pranav Kasela</h1>
-    <p>Applied Scientist<br>Inception, Abu Dhabi</p>
-    <p>Ph.D.<br>University of Milan-Bicocca & ISTI-CNR, Pisa</p>
-    <p style="font-size: 0.9em;">pranav.kasela (at) gmail.com</p>
-    <nav class="nav" aria-label="Main Navigation">
-      <a href="#about_me" class="nav-link">About Me</a>
-      <a href="#publications" class="nav-link">Publications</a>
-      <a href="#certifications" class="nav-link">Certifications</a>
-      <a href="#services" class="nav-link">Services</a>
-      <a href="#work_experience" class="nav-link">Work Experience</a>
+  <button class="mobile-menu-toggle" aria-controls="sidebar" aria-expanded="false" aria-label="Toggle navigation">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
 
-    </nav>
-    <div class="icons">
-      <a href="https://github.com/pkasela/" title="GitHub"><i class="fab fa-github"></i></a>
-      <a href="https://scholar.google.com/citations?user=EcxlAAcAAAAJ&hl=en" title="Google Scholar"><i class="fas fa-graduation-cap"></i></a>
-      <a href="https://www.linkedin.com/in/pranav-kasela/" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
-    </div>
+  <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Toggle color theme" aria-pressed="true">
+    <span class="theme-icon sun" aria-hidden="true"><i class="fas fa-sun"></i></span>
+    <span class="theme-icon moon" aria-hidden="true"><i class="fas fa-moon"></i></span>
+    <span class="theme-knob" aria-hidden="true"></span>
+    <span class="theme-toggle-text">Switch to light mode</span>
+  </button>
+
+  <div class="mobile-backdrop" id="mobile-backdrop"></div>
+
+  <div class="layout-shell">
+    <aside class="sidebar" id="sidebar">
+      <img src="assets/img/avatar.png" alt="Pranav Kasela" loading="lazy" width="100" height="100" class="avatar">
+      <h1>Pranav Kasela</h1>
+      <p class="sidebar-role">Applied Scientist<br>Inception, Abu Dhabi</p>
+      <p class="sidebar-edu">Ph.D.</p>
+      <p class="sidebar-email">pranav.kasela (at) gmail.com</p>
+
+      <nav class="nav" aria-label="Main Navigation">
+        <a href="#about_me" class="nav-link">About</a>
+        <a href="#publications" class="nav-link">Publications</a>
+        <a href="#certifications" class="nav-link">Awards</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#work_experience" class="nav-link">Experience</a>
+      </nav>
+
+      <div class="icons">
+        <a href="https://github.com/pkasela/" title="GitHub" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://scholar.google.com/citations?user=EcxlAAcAAAAJ&hl=en" title="Google Scholar" aria-label="Google Scholar"><i class="fas fa-graduation-cap"></i></a>
+        <a href="https://www.linkedin.com/in/pranav-kasela/" title="LinkedIn" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+      </div>
+    </aside>
+
+    <main>
+      <section class="hero reveal-on-scroll" id="top">
+        <p class="eyebrow">Researcher in NLP, IR, and LLM Systems</p>
+        <h2>Building retrieval systems that move from papers to production.</h2>
+        <p class="hero-copy">
+          I work at the intersection of information retrieval, user modeling, and generative AI. My recent work has appeared at SIGIR,
+          NAACL, EMNLP, WWW, and ECIR, with a focus on personalized and domain-adaptive retrieval.
+        </p>
+      </section>
+
+      <section class="highlights reveal-on-scroll" aria-label="Key Highlights">
+        <article class="highlight-card">
+          <p class="highlight-label">Publications</p>
+          <p class="highlight-value">15+</p>
+          <p class="highlight-note">Top-tier and applied venues</p>
+        </article>
+        <article class="highlight-card">
+          <p class="highlight-label">Best Paper</p>
+          <p class="highlight-value">WI-IAT 2025</p>
+          <p class="highlight-note">Dense retrieval MoE work</p>
+        </article>
+        <article class="highlight-card">
+          <p class="highlight-label">Current Role</p>
+          <p class="highlight-value">Applied Scientist</p>
+          <p class="highlight-note">Inception, G42</p>
+        </article>
+      </section>
+
+      <section id="about_me" class="content-section reveal-on-scroll">
+        <h2>About Me</h2>
+        <p>
+          I am currently an Applied Scientist at Inception (G42). I bring 4+ years of work on information retrieval, personalized systems,
+          and large language models, with research that bridges foundational ideas and high-impact implementation.
+        </p>
+        <p>
+          Key Skills: GenAI, LLMs, IR, RAG | Machine Learning, Deep Learning | Python, R, C, Java | SQL, NoSQL |
+          Cloud Platforms (AWS/Azure) | Data Visualization (Tableau) | Big Data (Spark, Hadoop)
+        </p>
+      </section>
+
+      <section id="publications" class="content-section reveal-on-scroll">
+        <div class="section-heading">
+          <h2>Publications</h2>
+          <p>Filter by year. You can combine multiple years to compare publication periods.</p>
+        </div>
+
+        <div class="publication-filters" role="group" aria-label="Publication Filters">
+          <button class="filter-btn active" data-year="all" aria-pressed="true">All</button>
+          <button class="filter-btn" data-year="2022" aria-pressed="false">2022</button>
+          <button class="filter-btn" data-year="2023" aria-pressed="false">2023</button>
+          <button class="filter-btn" data-year="2024" aria-pressed="false">2024</button>
+          <button class="filter-btn" data-year="2025" aria-pressed="false">2025</button>
+          <button class="filter-btn" data-year="2026" aria-pressed="false">2026</button>
+        </div>
+
+        <div class="publication-grid" id="publication-grid">
+          <article class="publication publication-card" data-year="2022" data-tier="top" data-topic="ir personalized">
+            <div class="publication-meta">
+              <span class="badge top">CIKM 2022</span>
+              <span class="badge soft">IR Resource</span>
+            </div>
+            <h3 class="publication-title">A Multi-Domain Benchmark for Personalized Search Evaluation</h3>
+            <p class="publication-authors">Elias Bassani, <strong>Pranav Kasela</strong>, Alessandro Raganato, Gabriella Pasi</p>
+            <p class="publication-venue">Proceedings of the 31st ACM International Conference on Information and Knowledge Management</p>
+            <div class="publication-links"><a href="https://dl.acm.org/doi/pdf/10.1145/3511808.3557536">PDF</a> <a href="https://github.com/AmenRa/a-multi-domain-benchmark-for-personalized-search-evaluation">Code</a> <a href="https://github.com/AmenRa/amdbfpse-baselines">Baselines</a></div>
+          </article>
+
+          <article class="publication publication-card" data-year="2023" data-tier="mid" data-topic="ir personalized">
+            <div class="publication-meta">
+              <span class="badge">SIGIR-AP 2023</span>
+              <span class="badge soft">IR Resource</span>
+            </div>
+            <h3 class="publication-title">SE-PEF: a Resource for Personalized Expert Finding</h3>
+            <p class="publication-authors"><strong>Pranav Kasela</strong>, Gabriella Pasi, Raffaele Perego</p>
+            <p class="publication-venue">ACM SIGIR Conference on Research and Development in Information Retrieval in the Asia Pacific Region</p>
+            <div class="publication-links"><a href="https://dl.acm.org/doi/pdf/10.1145/3624918.3625335">PDF</a> <a href="https://github.com/pkasela/SE-PEF">Code</a></div>
+          </article>
+
+          <article class="publication publication-card" data-year="2024" data-tier="top" data-topic="ir moe">
+            <div class="publication-meta">
+              <span class="badge top">ECIR 2024</span>
+              <span class="badge soft">IR MoE</span>
+            </div>
+            <h3 class="publication-title">DESIRE-ME: Domain-Enhanced Supervised Information Retrieval Using Mixture-of-Experts</h3>
+            <p class="publication-authors"><strong>Pranav Kasela</strong>, Gabriella Pasi, Raffaele Perego, Nicola Tonellotto</p>
+            <p class="publication-venue">European Conference on Information Retrieval</p>
+            <div class="publication-links"><a href="https://arxiv.org/pdf/2403.13468">PDF</a> <a href="https://github.com/pkasela/DESIRE-ME">Code</a></div>
+          </article>
+
+          <article class="publication publication-card" data-year="2024" data-tier="top" data-topic="ir qa">
+            <div class="publication-meta">
+              <span class="badge top">WWW 2024</span>
+              <span class="badge soft">IR Resource</span>
+            </div>
+            <h3 class="publication-title">SE-PQA: Personalized Community Question Answering</h3>
+            <p class="publication-authors"><strong>Pranav Kasela</strong>, Marco Braga, Gabriella Pasi, Raffaele Perego</p>
+            <p class="publication-venue">Companion Proceedings of the ACM Web Conference</p>
+            <div class="publication-links"><a href="https://arxiv.org/pdf/2306.16261">PDF</a> <a href="https://github.com/pkasela/SE-PQA">Code</a></div>
+          </article>
+
+          <article class="publication publication-card" data-year="2023" data-tier="mid" data-topic="medical llm">
+            <div class="publication-meta">
+              <span class="badge">arXiv</span>
+              <span class="badge soft">Medical IR</span>
+            </div>
+            <h3 class="publication-title">Utilizing ChatGPT to Enhance Clinical Trial Enrollment</h3>
+            <p class="publication-authors">Georgios Peikos, Symeon Symeonidis, <strong>Pranav Kasela</strong>, Gabriella Pasi</p>
+            <p class="publication-venue">Preprint</p>
+            <div class="publication-links"><a href="https://arxiv.org/pdf/2306.02077">PDF</a></div>
+          </article>
+
+          <article class="publication publication-card" data-year="2024" data-tier="top" data-topic="nlp ir personalization">
+            <div class="publication-meta">
+              <span class="badge top">NAACL 2024</span>
+              <span class="badge soft">IR</span>
+            </div>
+            <h3 class="publication-title">Denoising Attention for Query-aware User Modeling in Personalized Search</h3>
+            <p class="publication-authors">Elias Bassani, <strong>Pranav Kasela</strong>, Gabriella Pasi</p>
+            <p class="publication-venue">Annual Conference of the North American Chapter of the Association for Computational Linguistics</p>
+            <div class="publication-links"><a href="https://arxiv.org/pdf/2308.15968">PDF</a></div>
+          </article>
+
+          <article class="publication publication-card" data-year="2024" data-tier="mid" data-topic="llm qa nlp">
+            <div class="publication-meta">
+              <span class="badge">WI-IAT 2024</span>
+              <span class="badge soft">IR Synthetic Resource</span>
+            </div>
+            <h3 class="publication-title">Synthetic Data Generation with Large Language Models for Personalized Community Question Answering</h3>
+            <p class="publication-authors">Marco Braga, <strong>Pranav Kasela</strong>, Alessandro Raganato, Gabriella Pasi</p>
+            <p class="publication-venue">IEEE International Conference on Web Intelligence and Intelligent Agent Technology</p>
+            <div class="publication-links"><a href="https://arxiv.org/pdf/2410.22182">PDF</a> <a href="https://github.com/pkasela/SY_SE-PQA">Code</a></div>
+          </article>
+
+          <article class="publication publication-card" data-year="2024" data-tier="mid" data-topic="medical llm nlp">
+            <div class="publication-meta">
+              <span class="badge">WI-IAT 2024</span>
+              <span class="badge soft">Medical IR</span>
+            </div>
+            <h3 class="publication-title">Leveraging Large Language Models for Medical Information Extraction and Query Generation</h3>
+            <p class="publication-authors">Georgios Peikos, <strong>Pranav Kasela</strong>, Gabriella Pasi</p>
+            <p class="publication-venue">IEEE International Conference on Web Intelligence and Intelligent Agent Technology</p>
+            <div class="publication-links"><a href="https://arxiv.org/pdf/2410.23851">PDF</a> <a href="https://github.com/pkasela/LLMs-for-Medical-IE-and-QG">Code</a></div>
+          </article>
+
+          <article class="publication publication-card" data-year="2025" data-tier="top" data-topic="ir knowledge-graph">
+            <div class="publication-meta">
+              <span class="badge top">Information Systems</span>
+              <span class="badge soft">Personalized IR with Knowledge-Graphs</span>
+            </div>
+            <h3 class="publication-title">PARK: Personalized Academic Retrieval with Knowledge-Graphs</h3>
+            <p class="publication-authors"><strong>Pranav Kasela</strong>, Gabriella Pasi, Raffaele Perego</p>
+            <p class="publication-venue">Information Systems Journal</p>
+            <div class="publication-links"><a href="https://doi.org/10.1016/j.is.2025.102574">PDF</a> <a href="https://github.com/pkasela/PARK-Personalized_Academic_Retrieval_with_Knowledge-graphs">Code</a></div>
+          </article>
+
+          <article class="publication publication-card" data-year="2025" data-tier="top" data-topic="ir retrieval">
+            <div class="publication-meta">
+              <span class="badge top">SIGIR 2025</span>
+              <span class="badge soft">Parameter-Efficient IR</span>
+            </div>
+            <h3 class="publication-title">Investigating Task Arithmetic for Zero-Shot Information Retrieval</h3>
+            <p class="publication-authors">Marco Braga, <strong>Pranav Kasela</strong>, Alessandro Raganato, Gabriella Pasi</p>
+            <p class="publication-venue">The 48th International ACM SIGIR Conference on Research and Development in Information Retrieval</p>
+            <div class="publication-links"><a href="https://dl.acm.org/doi/pdf/10.1145/3726302.3730216">PDF</a> <a href="https://github.com/DetectiveMB/Task-Arithmetic-for-ZS-IR">Code</a></div>
+          </article>
+
+          <article class="publication publication-card" data-year="2025" data-tier="mid" data-topic="nlp translation">
+            <div class="publication-meta">
+              <span class="badge">CLiC-it 2025</span>
+              <span class="badge soft">NLP</span>
+            </div>
+            <h3 class="publication-title">DIETA: A Decoder-only Transformer-based Model for Italian-English Machine TrAnslation</h3>
+            <p class="publication-authors"><strong>Pranav Kasela</strong>, Marco Braga, Alessandro Ghiotto, Andrea Pilzer, Marco Viviani, Alessandro Raganato</p>
+            <p class="publication-venue">Eleventh Italian Conference on Computational Linguistics</p>
+            <div class="publication-links"><a href="https://clic2025.unica.it/wp-content/uploads/2025/09/51_main_long.pdf">PDF</a> <a href="https://github.com/pkasela/DIETA-Machine-Translation">Code</a></div>
+          </article>
+
+          <article class="publication publication-card" data-year="2025" data-tier="top" data-topic="nlp retrieval">
+            <div class="publication-meta">
+              <span class="badge top">EMNLP 2025</span>
+              <span class="badge soft">IR</span>
+            </div>
+            <h3 class="publication-title">Leveraging Cognitive Complexity of Texts for Contextualization in Dense Retrieval</h3>
+            <p class="publication-authors">Effrosyni Sokli, Georgios Peikos, <strong>Pranav Kasela</strong>, Gabriella Pasi</p>
+            <p class="publication-venue">Conference on Empirical Methods in Natural Language Processing</p>
+            <div class="publication-links"><a href="https://aclanthology.org/2025.emnlp-main.1377.pdf">PDF</a> <a href="https://github.com/FaySokli/DenseC3">Code</a></div>
+          </article>
+
+          <article class="publication publication-card" data-year="2025" data-tier="mid" data-topic="ir moe">
+            <div class="publication-meta">
+              <span class="badge">WI-IAT 2025</span>
+              <span class="badge award">Best Paper</span>
+            </div>
+            <h3 class="publication-title">Mixture of Experts Approaches in Dense Retrieval Tasks</h3>
+            <p class="publication-authors">Effrosyni Sokli, <strong>Pranav Kasela</strong>, Georgios Peikos, Gabriella Pasi</p>
+            <p class="publication-venue">IEEE International Conference on Web Intelligence and Intelligent Agent Technology</p>
+            <div class="publication-links"><a href="https://arxiv.org/pdf/2510.15683">PDF</a> <a href="https://github.com/FaySokli/SB-MoE">Code</a></div>
+          </article>
+
+          <article class="publication publication-card" data-year="2026" data-tier="mid" data-topic="ir moe">
+            <div class="publication-meta">
+              <span class="badge">arXiv 2026</span>
+              <span class="badge soft">Domain Specific IR</span>
+            </div>
+            <h3 class="publication-title">DRAMA: Domain Retrieval using Adaptive Module Allocation</h3>
+            <p class="publication-authors"><strong>Pranav Kasela</strong>, Marco Braga, Ophir Frieder, Nazli Goharian, Gabriella Pasi, Raffaele Perego</p>
+            <p class="publication-venue">Preprint</p>
+            <div class="publication-links"><a href="https://arxiv.org/pdf/2602.14960">PDF</a> <a href="https://github.com/pkasela/DRAMA_Domain-Retrieval-using-Adaptive-Module-Allocation">Code</a></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="certifications" class="content-section reveal-on-scroll">
+        <h2>Certifications and Awards</h2>
+        <ul class="timeline-list">
+          <li>
+            <div class="timeline-card">
+              <strong>SAS Viya Certified Specialist - Machine Learning</strong>
+              <a href="https://www.credly.com/badges/bb4323d5-7198-4ce0-9187-546b904582c2" target="_blank" class="verify-link">Verify</a>
+            </div>
+          </li>
+          <li>
+            <div class="timeline-card">
+              <strong>Cloud Management with Docker and Kubernetes</strong>
+              <a href="https://bestr.it/verify/O5JWKT3SOE" target="_blank" class="verify-link">Verify</a>
+            </div>
+          </li>
+          <li>
+            <div class="timeline-card">
+              <strong>Kirey Group Kaggle Challenge - Technical Award</strong>
+              <a href="https://www.kaggle.com/competitions/kirey-group-gimme5" target="_blank" class="verify-link">Verify on Kaggle</a>
+            </div>
+          </li>
+          <li>
+            <div class="timeline-card">
+              <strong>Fondazione Tronchetti Provera Grant</strong>
+              <p>Awarded to top-performing students in Data Science.</p>
+            </div>
+          </li>
+          <li>
+            <div class="timeline-card">
+              <strong>Outstanding Reviewer Award - ECIR 2024</strong>
+              <a href="https://www.ecir2024.org/awards/#cde-flex-content-2-2" target="_blank" class="verify-link">Verify</a>
+            </div>
+          </li>
+          <li>
+            <div class="timeline-card">
+              <strong>Best Paper Award - WI-IAT 2025</strong>
+              <p>Mixture of Experts Approaches in Dense Retrieval Tasks</p>
+              <a href="https://www.disco.unimib.it/en/news/effrosyni-sokli-pranav-kasela-georgios-peikos-and-gabriella-pasi-received-best-paper-award-wi-iat" target="_blank" class="verify-link">Verify</a>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section id="services" class="content-section reveal-on-scroll">
+        <h2>Services</h2>
+        <div class="dual-column">
+          <article class="panel-card">
+            <h3>Conference Reviews</h3>
+            <ul>
+              <li>ICTIR 2022</li>
+              <li>ICTIR 2023</li>
+              <li>CIKM 2023</li>
+              <li>CIKM 2024</li>
+              <li>ECIR 2024</li>
+              <li>ECIR 2025</li>
+              <li>RecSys 2024</li>
+              <li>SIGIR 2025</li>
+              <li>ECAI 2025</li>
+              <li>ACL 2025</li>
+              <li>EMNLP 2025</li>
+            </ul>
+          </article>
+          <article class="panel-card">
+            <h3>Journal Reviews</h3>
+            <ul>
+              <li>Computers in Biology and Medicine</li>
+              <li>Pattern Recognition Letters</li>
+              <li>Information Systems</li>
+              <li>ACM Transactions on Information Systems</li>
+              <li>Neural Networks</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="work_experience" class="content-section reveal-on-scroll">
+        <h2>Work Experience</h2>
+
+        <div class="experience-timeline">
+          <article class="experience-item">
+            <p class="experience-duration">Sep 2025 - Present</p>
+            <span class="experience-track industry">Industry</span>
+            <h3 class="experience-title">Applied Scientist</h3>
+            <p class="experience-affiliation">Inception, G42, Abu Dhabi</p>
+          </article>
+
+          <article class="experience-item">
+            <p class="experience-duration">Sep 2024 - Aug 2025</p>
+            <span class="experience-track academic">Academic</span>
+            <h3 class="experience-title">Post Doctoral Researcher</h3>
+            <p class="experience-affiliation">University of Milano-Bicocca</p>
+          </article>
+
+          <article class="experience-item">
+            <p class="experience-duration">Sep 2024 - Aug 2025</p>
+            <span class="experience-track academic">Academic</span>
+            <h3 class="experience-title">Teaching Assistant, IR and Recommender Systems</h3>
+            <p class="experience-affiliation">University of Pavia and University of Milano-Bicocca</p>
+          </article>
+
+          <article class="experience-item">
+            <p class="experience-duration">Sep 2021 - Sep 2024</p>
+            <span class="experience-track academic">Academic</span>
+            <h3 class="experience-title">Ph.D. Researcher</h3>
+            <p class="experience-affiliation">University of Milano-Bicocca and ISTI-CNR, Pisa</p>
+          </article>
+
+          <article class="experience-item">
+            <p class="experience-duration">Sep 2022 - Aug 2024</p>
+            <span class="experience-track academic">Academic</span>
+            <h3 class="experience-title">Teaching Assistant, Information Retrieval</h3>
+            <p class="experience-affiliation">University of Milano-Bicocca</p>
+            <p class="experience-note">Conducted during Ph.D. period.</p>
+          </article>
+
+          <article class="experience-item">
+            <p class="experience-duration">Sep 2022 - Aug 2024</p>
+            <span class="experience-track academic">Academic</span>
+            <h3 class="experience-title">Tutor and Teaching Assistant, Text Mining and Search</h3>
+            <p class="experience-affiliation">University of Milano-Bicocca</p>
+            <p class="experience-note">Conducted during Ph.D. period.</p>
+          </article>
+
+          <article class="experience-item">
+            <p class="experience-duration">Feb 2021 - Aug 2021</p>
+            <span class="experience-track academic">Academic</span>
+            <h3 class="experience-title">Research Assistant</h3>
+            <p class="experience-affiliation">University of Milano-Bicocca</p>
+          </article>
+        </div>
+      </section>
+
+      <footer>
+        <p>&copy; 2026 Pranav Kasela. All rights reserved.</p>
+      </footer>
+    </main>
   </div>
-  <main>
-    <section id="about_me">
-      <h2>About Me</h2>
-      <p>I’m a currently an applied scientist in Inception - G42. I have 4+ years of experience in information retrieval, personalized systems, and large language models. I’ve published in top-tier venues such as SIGIR, NAACL, WWW, EMNLP, and ECIR.
-          My work bridges foundational research and applied ML, focusing on NLP, user modeling, neural retrieval, and scalable IR systems.</p>
-          <p>Key Skills: GenAI, LLMs, IR, RAG | Machine Learning, Deep Learning | Python, R, C, Java | SQL, NoSQL | Cloud Platforms (AWS/Azure) | Data Visualization (Tableau) | Big Data (Spark, Hadoop)</p>
-    </section>
-
-    <section id="publications">
-      <h2>Publications</h2>
-      <div class="publication">
-        <div class="publication-title">A Multi-Domain Benchmark for Personalized Search Evaluation</div>
-        <div class="publication-authors">Elias Bassani, <strong>Pranav Kasela</strong>, Alessandro Raganato, Gabriella Pasi</div>
-        <div class="publication-venue">CIKM ‘22: Proceedings of the 31st ACM International Conference on Information & Knowledge Management</div>
-        <div class="publication-links"><a href="https://dl.acm.org/doi/pdf/10.1145/3511808.3557536">PDF</a> <a href="https://github.com/AmenRa/a-multi-domain-benchmark-for-personalized-search-evaluation">Code</a> <a href="https://github.com/AmenRa/amdbfpse-baselines">Baselines Code</a></div>
-      </div>
-
-      <div class="publication">
-        <div class="publication-title">SE-PEF: a Resource for Personalized Expert Finding</div>
-        <div class="publication-authors"><strong>Pranav Kasela</strong>, Gabriella Pasi, Raffaele Perego</div>
-        <div class="publication-venue">SIGIR-AP ‘23: Proceedings of the Annual International ACM SIGIR Conference on Research and Development in Information Retrieval in the Asia Pacific Region</div>
-        <div class="publication-links"><a href="https://dl.acm.org/doi/pdf/10.1145/3624918.3625335">PDF</a> <a href="https://github.com/pkasela/SE-PEF">Code</a></div>
-      </div>
-
-      <div class="publication">
-        <div class="publication-title">DESIRE-ME: Domain-Enhanced Supervised Information Retrieval Using Mixture-of-Experts</div>
-        <div class="publication-authors"><strong>Pranav Kasela</strong>, Gabriella Pasi, Raffaele Perego, Nicola Tonellotto</div>
-        <div class="publication-venue">ECIR ‘24: European Conference on Information Retrieval</div>
-        <div class="publication-links"><a href="https://arxiv.org/pdf/2403.13468">PDF</a> <a href="https://github.com/pkasela/DESIRE-ME">Code</a></div>
-      </div>
-
-      <div class="publication">
-        <div class="publication-title">SE-PQA: Personalized Community Question Answering</div>
-        <div class="publication-authors"><strong>Pranav Kasela</strong>, Marco Braga, Gabriella Pasi, Raffaele Perego</div>
-        <div class="publication-venue">WWW ‘24: Companion Proceedings of the ACM on Web Conference 2024</div>
-        <div class="publication-links"><a href="https://arxiv.org/pdf/2306.16261">PDF</a> <a href="https://github.com/pkasela/SE-PQA">Code</a></div>
-      </div>
-
-      <div class="publication">
-        <div class="publication-title">Utilizing ChatGPT to Enhance Clinical Trial Enrollment</div>
-        <div class="publication-authors">Georgios Peikos, Symeon Symeonidis, <strong>Pranav Kasela</strong>, Gabriella Pasi</div>
-        <div class="publication-venue">arXiv</div>
-        <div class="publication-links"><a href="https://arxiv.org/pdf/2306.02077">PDF</a></div>
-      </div>
-
-      <div class="publication">
-        <div class="publication-title">Denoising Attention for Query-aware User Modeling in Personalized Search</div>
-        <div class="publication-authors">Elias Bassani, <strong>Pranav Kasela</strong>, Gabriella Pasi</div>
-        <div class="publication-venue">NAACL ‘24: Annual Conference of the North American Chapter of the Association for Computational Linguistics</div>
-        <div class="publication-links"><a href="https://arxiv.org/pdf/2308.15968">PDF</a></div>
-      </div>
-
-      <div class="publication">
-        <div class="publication-title">Synthetic Data Generation with Large Language Models for Personalized Community Question Answering</div>
-        <div class="publication-authors">Marco Braga, <strong>Pranav Kasela</strong>, Alessandro Raganato, Gabriella Pasi</div>
-        <div class="publication-venue">WI-IAT ‘24: 2024 IEEE International Conference on Web Intelligence and Intelligent Agent Technology</div>
-        <div class="publication-links"><a href="https://arxiv.org/pdf/2410.22182">PDF</a> <a href="https://github.com/pkasela/SY_SE-PQA">Code</a></div>
-      </div>
-
-      <div class="publication">
-        <div class="publication-title">Leveraging Large Language Models for Medical Information Extraction and Query Generation</div>
-        <div class="publication-authors">Georgios Peikos, <strong>Pranav Kasela</strong>, Gabriella Pasi</div>
-        <div class="publication-venue">WI-IAT ‘24: 2024 IEEE International Conference on Web Intelligence and Intelligent Agent Technology</div>
-        <div class="publication-links"><a href="https://arxiv.org/pdf/2410.23851">PDF</a> <a href="https://github.com/pkasela/LLMs-for-Medical-IE-and-QG">Code</a></div>
-      </div>
-
-      <div class="publication">
-        <div class="publication-title">PARK: Personalized Academic Retrieval with Knowledge-Graphs</div>
-        <div class="publication-authors"><strong>Pranav Kasela</strong>, Gabriella Pasi, Raffaele Perego</div>
-        <div class="publication-venue">Information Systems</div>
-        <div class="publication-links"><a href="https://doi.org/10.1016/j.is.2025.102574">PDF</a> <a href="https://github.com/pkasela/PARK-Personalized_Academic_Retrieval_with_Knowledge-graphs">Code</a></div>
-      </div>
-
-      <div class="publication">
-        <div class="publication-title">Investigating Task Arithmetic for Zero-Shot Information Retrieval</div>
-        <div class="publication-authors">Marco Braga, <strong>Pranav Kasela</strong>, Alessandro Raganato, Gabriella Pasi</div>
-        <div class="publication-venue">SIGIR ‘25: The 48th International ACM SIGIR Conference on Research and Development in Information Retrieval</div>
-        <div class="publication-links"><a href="https://dl.acm.org/doi/pdf/10.1145/3726302.3730216">PDF</a> <a href="https://github.com/DetectiveMB/Task-Arithmetic-for-ZS-IR">Code</a></div>
-      </div>
-
-      <div class="publication">
-        <div class="publication-title">DIETA: A Decoder-only Transformer-based Model for Italian-English Machine TrAnslation</div>
-        <div class="publication-authors"><strong>Pranav Kasela</strong>, Marco Braga, Alessandro Ghiotto, Andrea Pilzer, Marco Viviani, Alessandro Raganato</div>
-        <div class="publication-venue">CLiC-it ‘25: Eleventh Italian Conference on Computational Linguistics</div>
-        <div class="publication-links"><a href="https://clic2025.unica.it/wp-content/uploads/2025/09/51_main_long.pdf">PDF</a> <a href="https://github.com/pkasela/DIETA-Machine-Translation">Code</a></div>
-      </div>
-
-      <div class="publication">
-        <div class="publication-title">Leveraging Cognitive Complexity of Texts for Contextualization in Dense Retrieval</div>
-        <div class="publication-authors">Effrosyni Sokli, Georgios Peikos, <strong>Pranav Kasela</strong>, Gabriella Pasi</div>
-        <div class="publication-venue">EMNLP ‘25: The 2025 Conference on Empirical Methods in Natural Language Processing</div>
-        <div class="publication-links"><a href="https://aclanthology.org/2025.emnlp-main.1377.pdf">PDF</a> <a href="https://github.com/FaySokli/DenseC3">Code</a></div>
-      </div>
-      
-      <div class="publication">
-        <div class="publication-title">Mixture of Experts Approaches in Dense Retrieval Tasks</div>
-        <div class="publication-authors">Effrosyni Sokli, <strong>Pranav Kasela</strong>, Georgios Peikos, Gabriella Pasi</div>
-        <div class="publication-venue">WI-IAT ‘25: 2025 IEEE International Conference on Web Intelligence and Intelligent Agent Technology</div>
-        <div class="publication-links"><a href="https://arxiv.org/pdf/2510.15683">PDF</a> <a href="https://github.com/FaySokli/SB-MoE">Code</a></div>
-      </div>
-
-      <div class="publication">
-        <div class="publication-title">DRAMA: Domain Retrieval using Adaptive Module Allocation</div>
-        <div class="publication-authors"><strong>Pranav Kasela</strong>, Marco Braga, Ophir Frieder, Nazli Goharian, Gabriella Pasi, Raffaele Perego</div>
-        <div class="publication-venue">arXiv</div>
-        <div class="publication-links"><a href="https://arxiv.org/pdf/2602.14960">PDF</a> <a href="https://github.com/pkasela/DRAMA_Domain-Retrieval-using-Adaptive-Module-Allocation">Code</a></div>
-      </div>
-      
-    </section>
-
-    <section id="certifications">
-      <h2>Certifications & Awards</h2>
-
-      <ul>
-        <li>
-          <div class="cert-details">
-            <strong>SAS Viya Certified Specialist – Machine Learning</strong>
-          <a href="https://www.credly.com/badges/bb4323d5-7198-4ce0-9187-546b904582c2" target="_blank" class="verify-link">Verify</a>
-          </div>
-        </li>
-
-        <li>
-          <strong>Cloud Management with Docker and Kubernetes.</strong> 
-          <a href="https://bestr.it/verify/O5JWKT3SOE" target="_blank" class="verify-link">Verify</a>
-        </li>
-
-        <li>
-          <strong>Kirey Group Kaggle Challenge – Technical Award</strong>
-          <a href="https://www.kaggle.com/competitions/kirey-group-gimme5" target="_blank" class="verify-link">Verify on Kaggle</a>
-        </li>
-
-        <li>
-          <strong>Fondazione Tronchetti Provera Grant</strong> – Awarded to top-performing students in Data Science.
-        </li>
-
-        <li>
-          <strong>Outstanding Reviewer Award – ECIR 2024</strong>
-          <a href="https://www.ecir2024.org/awards/#cde-flex-content-2-2" target="_blank" class="verify-link">Verify</a>
-        </li>
-        
-        <li>
-          <strong>Best Paper Award – WI-IAT 2025</strong> - "Mixture of Experts Approaches in Dense Retrieval Tasks"
-          <a href="https://www.disco.unimib.it/en/news/effrosyni-sokli-pranav-kasela-georgios-peikos-and-gabriella-pasi-received-best-paper-award-wi-iat" target="_blank" class="verify-link">Verify</a>
-        </li>
-      </ul>
-    </section>
-
-    <section id="services">
-      <h2>Services</h2>
-      <h3>Conference Reviews:</h3>
-      <ul>
-        <li>ICTIR 2022</li>
-        <li>ICTIR 2023</li>
-        <li>CIKM 2023</li>
-        <li>CIKM 2024</li>
-        <li>ECIR 2024</li>
-        <li>ECIR 2025</li>
-        <li>RecSys 2024</li>
-        <li>SIGIR 2025</li>
-        <li>ECAI 2025</li>
-        <li>ACL 2025</li>
-        <li>EMNLP 2025</li>
-      </ul>
-      <h3>Journal Reviews:</h3>
-      <ul>
-        <li>Computers in Biology and Medicine</li>
-        <li>Pattern Recognition Letters</li>
-        <li>Information Systems</li>
-        <li>ACM Transactions On Information Systems</li>
-        <li>Neural Networks</li>
-      </ul>
-    </section>
-
-      <section id="work_experience">
-      <h2>Work Experience</h2>
-      
-      <div class="job">
-        <div class="job-title">Applied Scientist</div>
-        <div class="job-duration">Sep 2025 – Present</div>
-        <div class="job-affiliation">Inception, G42, Abu Dhabi</div>
-      </div>
-
-      <div class="job">
-        <div class="job-title">Post Doc Researcher</div>
-        <div class="job-duration">Sep 2024 – Aug 2025</div>
-        <div class="job-affiliation">University of Milano-Bicocca</div>
-      </div>
-      
-      <div class="job">
-        <div class="job-title">Information Retrieval, Master Degree in Computer Science</div>
-        <div class="job-role">Teaching Assistant</div>
-        <div class="job-duration">Sep 2022 – Aug 2024</div>
-        <div class="job-affiliation">University of Milano-Bicocca</div>
-      </div>
-
-      <div class="job">
-        <div class="job-title">Text Mining & Search, Master Degree in Data Science</div>
-        <div class="job-role">Tutor & Teaching Assistant</div>
-        <div class="job-duration">Sep 2022 – Aug 2024</div>
-        <div class="job-affiliation">University of Milano-Bicocca</div>
-      </div>
-
-      <div class="job">
-        <div class="job-title">Information Retrieval and Recommender Systems, Bachelor’s Degree in Artificial Intelligence</div>
-        <div class="job-role">Teaching Assistant</div>
-        <div class="job-duration">Sep 2024 – Aug 2025</div>
-        <div class="job-affiliation">University of Pavia and University of Milano-Bicocca</div>
-      </div>
-
-      <div class="job">
-        <div class="job-title">Research Assistant</div>
-        <div class="job-duration">Feb 2021 – Aug 2021</div>
-        <div class="job-affiliation">University of Milano-Bicocca</div>
-      </div>
-    </section>
-
-
-    <footer>
-      <p>&copy; 2025 Pranav Kasela. All rights reserved.</p>
-    </footer>
-  </main>
 </body>
 </html>
