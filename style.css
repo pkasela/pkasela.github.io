@@ -510,14 +510,29 @@ h2 {
   color: #8ef4e3;
 }
 
+[data-theme="light"] .badge.soft {
+  background: rgba(13, 148, 136, 0.16);
+  color: #0a5a54;
+}
+
 .badge.top {
   background: rgba(29, 211, 176, 0.24);
   color: #88f9e7;
 }
 
+[data-theme="light"] .badge.top {
+  background: rgba(13, 148, 136, 0.2);
+  color: #084f4a;
+}
+
 .badge.award {
   background: rgba(255, 201, 120, 0.24);
   color: #ffdca8;
+}
+
+[data-theme="light"] .badge.award {
+  background: rgba(138, 90, 0, 0.16);
+  color: #5f3a00;
 }
 
 .publication-title {
@@ -579,6 +594,11 @@ h2 {
   color: #9bf7e8;
   font-weight: 600;
   font-size: 0.82rem;
+}
+
+[data-theme="light"] .verify-link {
+  background: rgba(13, 148, 136, 0.2);
+  color: #084f4a;
 }
 
 .dual-column {
@@ -671,9 +691,19 @@ h2 {
   color: #9dd1ff;
 }
 
+[data-theme="light"] .experience-track.academic {
+  background: rgba(55, 147, 255, 0.2);
+  color: #114c89;
+}
+
 .experience-track.industry {
   background: rgba(29, 211, 176, 0.2);
   color: #9bf7e8;
+}
+
+[data-theme="light"] .experience-track.industry {
+  background: rgba(13, 148, 136, 0.2);
+  color: #084f4a;
 }
 
 .experience-affiliation {
